@@ -1,6 +1,6 @@
 # Hi there, I'm Kaushal Sahu 👋
 
-<img width="1200" height="300" alt="GitHub Banner - Kaushal" src="https://github.com/user-attachments/assets/e4aa63ef-92ee-4589-847c-85db185bdcc2" />
+<img width="2400" height="600" alt="GitHub_Banner_Kaushal_simple" src="https://github.com/user-attachments/assets/8a70fdef-b598-4f43-917a-a1edc4fc4128" />
 
 ## 🚀 About Me
 
@@ -15,7 +15,7 @@
   <a href="https://linkedin.com/in/sahukaushal" target="_blank" title="LinkedIn">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2.svg?&style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   &nbsp;
-  <a href="https://x.com/kaushalsahu_07" target="_blank" title="X Twitter">
+  <a href="https://x.com/kaushalrsahu" target="_blank" title="X Twitter">
     <img src="https://img.shields.io/badge/X Twitter-000000.svg?&style=for-the-badge&logo=twitter&logoColor=white"/></a>
      &nbsp;
   <a href="https://sahukaushal.tech" target="_blank" title="Portfolio">
